@@ -6,7 +6,7 @@
 - [x] Créer le logo et la charte
 - [x] Réunir les sources historiques
 - [x] Choisir le style : pixel art 2D, vu de dessus
-- [x] Dessiner le héros et sa marche
+- [x] Dessiner le héros : repos, marche et course, dans 8 directions
 - [ ] Dessiner les carreaux de l'atelier
 - [ ] Créer la mascotte
 - [ ] Répondre aux questions ci-dessous
