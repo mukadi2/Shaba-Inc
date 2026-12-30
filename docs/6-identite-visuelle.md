@@ -47,8 +47,6 @@ Les deux polices sont libres (licence OFL) et fournies avec leur licence dans [`
 - Des panneaux arrondis, sans contour épais, ni ombre, ni dégradé.
 - Un seul bouton vert par panneau, pour l'action principale.
 
-## Les premières images
+## Le style du jeu
 
-Ces images datent d'avant l'idée de la ville inventée. Elles s'inspirent de Lubumbashi et montrent une piste en pixel art. Ce n'est pas le style final, qui reste à choisir.
-
-![Premier essai sur ordinateur](../visuels/premier-essai/ordinateur.png)
+Le jeu est en **pixel art 2D, vu de dessus** (« top-down »). Le décor est fait de carreaux posés sur une grille.

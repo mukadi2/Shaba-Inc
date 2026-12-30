@@ -19,8 +19,9 @@ Le projet est en préparation : il n'y a pas encore de version jouable. Le nom, 
 | --- | --- |
 | Nom, logo, couleurs et polices | Fait |
 | Ville inventée, moteur Godot, ordinateur et mobile | Décidé |
+| Style : pixel art 2D, vu de dessus | Décidé |
 | Histoire, chapitres et règles du jeu | Proposé |
-| Héros, nom de la ville, vue et style des décors | À choisir |
+| Identité du héros et nom de la ville | À choisir |
 | Premier chapitre jouable | À faire |
 
 ## La documentation
@@ -41,4 +42,3 @@ Le projet est en préparation : il n'y a pas encore de version jouable. Le nom, 
 | `marque/logo/` | Le logo en SVG et en PNG |
 | `marque/charte/` | La charte graphique, en [PDF](marque/charte/charte.pdf) et en HTML |
 | `marque/polices/` | Cal Sans et Google Sans Flex, avec leurs licences |
-| `visuels/premier-essai/` | Les premières images du jeu, avant l'idée de la ville inventée |
