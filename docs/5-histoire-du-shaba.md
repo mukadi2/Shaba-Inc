@@ -1,6 +1,6 @@
 # Histoire du Shaba et sources
 
-Ce document sert de base aux pages d'histoire vraie du jeu. Les dates ci-dessous ont été vérifiées dans les passages cités ; les livres n'ont pas été lus en entier.
+Ce document est une référence. Le jeu est une fiction et ne raconte pas cette histoire. Les dates ci-dessous ont été vérifiées dans les passages cités ; les livres n'ont pas été lus en entier.
 
 ## Les grandes dates
 

@@ -2,7 +2,7 @@
 
 ## L'idée
 
-Le joueur reprend un petit atelier de cuivre dans une ville qui s'est vidée depuis la fermeture de sa fonderie. Il récupère du cuivre, le fond, fabrique, vend et embauche. Chaque progrès de l'atelier ramène quelque chose en ville : un marché, un minibus, une école, une gare.
+Le joueur reprend Shaba Inc, une petite entreprise de cuivre, dans une ville qui s'est vidée depuis la fermeture de sa mine. Il récupère du cuivre, le fond, fabrique, vend et embauche. Chaque progrès de l'atelier ramène quelque chose en ville : des clients, des emplois, la route, la lumière.
 
 Le jeu se situe dans la famille des jeux de gestion comme *Lumber Inc*, avec une histoire et des habitants en plus.
 
@@ -13,7 +13,7 @@ Le cuivre rapporte davantage à une ville quand elle le transforme elle-même au
 ## Ce qui est décidé
 
 - Le jeu s'appelle **Shaba Inc**.
-- L'histoire et la ville sont **inventées**. La ville s'inspire du Katanga, elle n'en copie aucune.
+- L'histoire et la ville sont **inventées**. Le jeu ne raconte pas l'histoire réelle du Shaba.
 - Le jeu est fait avec **Godot**.
 - Il fonctionne sur **ordinateur et mobile**.
 
@@ -25,8 +25,8 @@ Ces règles sont proposées. Elles servent à trancher quand on hésite.
 2. **La mine n'est pas embellie.** Les accidents et la pollution existent, et le joueur doit choisir : des casques pour tous ou une production plus rapide, protéger la rivière ou économiser.
 3. **Les enfants vont à l'école, jamais à la mine.** Le jeu ne montre pas le travail des enfants comme un moyen de progresser.
 4. **Aucune vraie entreprise.** Pas de nom ni de logo de la Gécamines ou d'une autre société. L'entreprise du jeu est inventée.
-5. **L'histoire vraie reste vraie.** Les pages du carnet qui parlent du passé s'appuient sur les [sources](5-histoire-du-shaba.md). Ce qui est inventé n'y est jamais présenté comme un fait.
-6. **Commencer petit.** Un premier chapitre d'environ dix minutes, terminé et agréable, avant de faire la suite.
+5. **Tout est fiction.** Pas de vraie ville, de vraie personne ni d'autorité réelle. Un message le dit au début du jeu.
+6. **Commencer petit.** Un début d'environ dix minutes, terminé et agréable, avant de faire la suite.
 
 ## Pourquoi ce nom
 

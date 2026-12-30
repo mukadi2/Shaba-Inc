@@ -7,32 +7,32 @@
 - [x] Réunir les sources historiques
 - [x] Choisir le style : pixel art 2D, vu de dessus
 - [x] Dessiner le héros : repos, marche et course, dans 8 directions
+- [x] Écrire l'histoire de base et choisir les noms
+- [ ] Détailler le prologue et l'acte 1, scène par scène
 - [ ] Dessiner les carreaux de l'atelier
 - [ ] Créer la mascotte
 - [ ] Répondre aux questions ci-dessous
 - [ ] Dessiner un écran du jeu dans le style choisi
 - [ ] Créer le projet Godot : un personnage qui se déplace dans l'atelier
-- [ ] Ajouter la boucle du premier chapitre : récupérer, fondre, vendre
-- [ ] Faire tester le premier chapitre par cinq personnes, sur téléphone
+- [ ] Ajouter la boucle de l'acte 1 : récupérer, fondre, vendre
+- [ ] Faire tester l'acte 1 par cinq personnes, sur téléphone
 - [ ] Corriger, puis décider de la suite
 
 ## Les questions ouvertes
 
 **L'histoire**
 
-1. Qui est le héros ? Son nom, son âge, son caractère.
-2. Que veut-il, et qu'est-ce qui l'en empêche ?
-3. Comment s'appelle la ville, et quels sont ses trois lieux principaux ?
-4. Que doit ressentir le joueur à la fin ?
+1. Garde-t-on le secret de la source ?
+2. Garde-t-on les deux fins : creuser le filon ou protéger la source ?
 
 **Le jeu**
 
-5. Gestion pure, ou gestion et histoire mélangées ?
+3. Gestion pure, ou gestion et histoire mélangées ?
 
 **Le projet**
 
-6. Quelle licence pour ce dépôt ? Il est public mais n'en a pas encore : par défaut, tous les droits sont réservés, sauf pour les polices.
-7. Quand faire la recherche de marque sur le nom ?
+4. Quelle licence pour ce dépôt ? Il est public mais n'en a pas encore : par défaut, tous les droits sont réservés, sauf pour les polices.
+5. Quand faire la recherche de marque sur le nom ?
 
 ## Qui fait quoi
 
