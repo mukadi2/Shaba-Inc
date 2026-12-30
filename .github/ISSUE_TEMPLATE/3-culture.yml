@@ -1,0 +1,21 @@
+name: Vérifier un détail congolais
+description: Un nom, un mot ou une habitude qui sonne faux ou qui peut blesser.
+labels: [documentation]
+body:
+  - type: textarea
+    id: detail
+    attributes:
+      label: Quel détail faut-il revoir ?
+      description: Copiez le passage, et dites où il se trouve.
+    validations:
+      required: true
+  - type: textarea
+    id: raison
+    attributes:
+      label: Pourquoi ?
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Que proposez-vous à la place ?
