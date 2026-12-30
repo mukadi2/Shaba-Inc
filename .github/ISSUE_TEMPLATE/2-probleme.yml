@@ -1,0 +1,27 @@
+name: Signaler un problème
+description: Une faute, un lien cassé, une image abîmée ou un bug du jeu.
+labels: [bug]
+body:
+  - type: textarea
+    id: probleme
+    attributes:
+      label: Que se passe-t-il ?
+    validations:
+      required: true
+  - type: input
+    id: endroit
+    attributes:
+      label: Où l'avez-vous vu ?
+      description: Le nom du fichier, de la page ou du lieu dans le jeu.
+    validations:
+      required: true
+  - type: textarea
+    id: attendu
+    attributes:
+      label: Que devrait-il se passer ?
+  - type: input
+    id: appareil
+    attributes:
+      label: Votre appareil
+      description: Seulement pour un bug du jeu.
+      placeholder: "Exemple : téléphone Android 14, ou Windows 11"

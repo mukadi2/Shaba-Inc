@@ -1,0 +1,36 @@
+name: Proposer une idée
+description: Une idée pour l'histoire, les règles, les images ou les sons.
+labels: [enhancement]
+body:
+  - type: dropdown
+    id: sujet
+    attributes:
+      label: De quoi s'agit-il ?
+      options:
+        - Histoire et dialogues
+        - Règles du jeu
+        - Images
+        - Son et musique
+        - Technique
+        - Autre
+    validations:
+      required: true
+  - type: textarea
+    id: idee
+    attributes:
+      label: Votre idée
+      description: Expliquez-la simplement, comme à un ami.
+    validations:
+      required: true
+  - type: textarea
+    id: interet
+    attributes:
+      label: Ce que cela apporte au joueur
+    validations:
+      required: true
+  - type: checkboxes
+    id: aide
+    attributes:
+      label: Participation
+      options:
+        - label: Je peux aider à la réaliser.
