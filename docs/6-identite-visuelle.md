@@ -44,7 +44,10 @@ Les deux polices sont libres (licence OFL) et fournies avec leur licence dans [`
 
 ## Les écrans
 
-- Des panneaux arrondis, sans contour épais, ni ombre, ni dégradé.
+- Des panneaux arrondis, avec un contour noir de 4 pixels et une ombre noire pleine, décalée vers le bas à droite.
+- Le même effet sur les boutons, en plus petit.
+- Une ombre verte sous les panneaux noirs, sur fond clair.
+- Pas d'ombre floue, ni de dégradé, ni d'ombre sur les textes.
 - Un seul bouton vert par panneau, pour l'action principale.
 
 ## Le style du jeu
