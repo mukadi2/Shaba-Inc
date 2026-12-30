@@ -41,5 +41,4 @@ Le projet est en préparation : il n'y a pas encore de version jouable. Le nom, 
 | `marque/logo/` | Le logo en SVG et en PNG |
 | `marque/charte/` | La charte graphique, en [PDF](marque/charte/charte.pdf) et en HTML |
 | `marque/polices/` | Cal Sans et Google Sans Flex, avec leurs licences |
-| `marque/archives/` | L'ancienne version du logo, au camion détaillé |
 | `visuels/premier-essai/` | Les premières images du jeu, avant l'idée de la ville inventée |
