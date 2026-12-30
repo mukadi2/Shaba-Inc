@@ -11,6 +11,8 @@
 
 > On n'y gagne pas seulement de l'argent, on fait revivre une ville.
 
+<p align="center"><img src="heros/apercu-marche.gif" alt="Le héros marche de face, vers la gauche, vers la droite et de dos" width="600"></p>
+
 ## Où en est le projet
 
 Le projet est en préparation : il n'y a pas encore de version jouable. Le nom, le logo et la charte existent. L'histoire et les règles du jeu sont proposées et restent à valider.
@@ -20,8 +22,9 @@ Le projet est en préparation : il n'y a pas encore de version jouable. Le nom, 
 | Nom, logo, couleurs et polices | Fait |
 | Ville inventée, moteur Godot, ordinateur et mobile | Décidé |
 | Style : pixel art 2D, vu de dessus | Décidé |
+| Dessin du héros, avec la marche | Fait |
 | Histoire, chapitres et règles du jeu | Proposé |
-| Identité du héros et nom de la ville | À choisir |
+| Nom et âge du héros, nom de la ville | À choisir |
 | Premier chapitre jouable | À faire |
 
 ## La documentation
@@ -39,6 +42,7 @@ Le projet est en préparation : il n'y a pas encore de version jouable. Le nom, 
 | Dossier | Contenu |
 | --- | --- |
 | `docs/` | La documentation |
+| `heros/` | Le héros en pixel art : marche, repos et ombre ([mode d'emploi](heros/LISEZMOI.md)) |
 | `marque/logo/` | Le logo en SVG et en PNG |
 | `marque/charte/` | La charte graphique, en [PDF](marque/charte/charte.pdf) et en HTML |
 | `marque/polices/` | Cal Sans et Google Sans Flex, avec leurs licences |
